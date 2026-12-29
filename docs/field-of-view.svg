@@ -1,0 +1,45 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title desc">
+  <title id="title">Horizontal expansion on a 5120 by 1440 display</title>
+  <desc id="desc">A plan view of a game board. A 2560 by 1440 viewport sits inside a 5120 by 1440 viewport, with 1280 more pixels on either side at the same height.</desc>
+  <defs>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="32" height="32">
+      <path d="M0 32V0H32" fill="none" stroke="#9daee3" stroke-opacity=".18"/>
+    </pattern>
+    <g id="unit" stroke="#52f8d3" stroke-width="2" fill="#103a42">
+      <circle r="11"/><path d="M-4 4L0 -5L4 4L0 2Z" fill="#52f8d3"/>
+    </g>
+    <g id="target" stroke="#fe9677" stroke-width="2" fill="#462732">
+      <path d="M0 -11L11 0L0 11L-11 0Z"/><circle r="2" fill="#fe9677"/>
+    </g>
+    <g id="wall" fill="#384c68" stroke="#6a839e">
+      <rect width="28" height="9" rx="2"/><rect x="32" width="28" height="9" rx="2"/>
+    </g>
+  </defs>
+  <rect width="1120" height="350" rx="14" fill="#0c1121"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#f2f6ff">
+    <text x="48" y="38" font-size="18" font-weight="bold" letter-spacing="2">HORIZONTAL FIELD OF VIEW</text>
+    <text x="1072" y="38" text-anchor="end" font-size="17" fill="#70efdb">32:9  /  5120 × 1440</text>
+    <g transform="translate(112 55)">
+      <rect width="896" height="252" fill="#102731" stroke="#57ebcf" stroke-width="2"/>
+      <rect x="224" width="448" height="252" fill="#1b203b" stroke="#b5a4ff" stroke-width="2"/>
+      <rect width="896" height="252" fill="url(#grid)"/>
+      <g stroke="#56f7d0" fill="none" stroke-width="2" stroke-dasharray="6 5">
+        <path d="M464 176H400V112H272V80H144"/>
+        <path d="M496 144H560V112H688V144H784"/>
+      </g>
+      <use xlink:href="#wall" x="66" y="121"/><use xlink:href="#wall" x="292" y="134"/>
+      <use xlink:href="#wall" x="452" y="118"/><use xlink:href="#wall" x="550" y="155"/>
+      <use xlink:href="#wall" x="735" y="100"/><use xlink:href="#wall" x="332" y="55"/>
+      <use xlink:href="#unit" x="464" y="176"/><use xlink:href="#unit" x="496" y="144"/>
+      <use xlink:href="#unit" x="432" y="144"/><use xlink:href="#unit" x="560" y="176"/>
+      <use xlink:href="#target" x="144" y="80"/><use xlink:href="#target" x="784" y="144"/>
+      <use xlink:href="#target" x="592" y="80"/>
+      <g text-anchor="middle" font-size="18" font-weight="bold">
+        <text x="448" y="231" fill="#d6cfff">16:9  /  2560 × 1440</text>
+        <text x="112" y="231" fill="#81f5da">+1280 px</text>
+        <text x="784" y="231" fill="#81f5da">+1280 px</text>
+      </g>
+    </g>
+    <text x="560" y="335" font-size="15" text-anchor="middle" fill="#b1bed8">Same height. More tiles on both sides. Conceptual diagram.</text>
+  </g>
+</svg>

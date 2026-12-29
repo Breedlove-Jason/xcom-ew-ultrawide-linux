@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.o
+*.log
+*.upk
+*.uncompressed_size
+*.uninstall*.txt
+*.sav
+*.dmp
+*.zip
+*.bundle
+build/
+dist/
+testing/
+.venv/
+.env
+.DS_Store

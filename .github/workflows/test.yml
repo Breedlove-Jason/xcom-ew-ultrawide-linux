@@ -1,0 +1,19 @@
+name: Linux tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  native:
+    strategy:
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify bundled files
+        run: sha256sum --check vendor/SHA256SUMS
+      - name: Exercise the installer and both native tools with synthetic data
+        run: python3 -m unittest discover -s tests -v
